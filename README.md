@@ -45,13 +45,6 @@ Five sources then provide six answers.
 **SEPA credit transfer → Wise** — a utility for converting SEPA pain.001.001.03 files containing salaries, taxes, contributions and supplier invoices into Wise batch-payment CSVs, while preserving the mandatory Slovenian payment reference (*sklic*).
 
 A small utility born from the traditional software-development methodology of: surely I cannot be the only person annoyed by this.
-
-**AI package architecture** — a way of building LLM assistants as modular packages: base, skills, SOPs and coordinator.
-
-The idea is to make them auditable, maintainable and possible to hand over to another person without also handing over three months of chat history and wishing them luck.
-
-**SEO capacity modelling** — a framework for estimating the realistic ceiling of organic search before anyone commits a budget to it.
-
 One of its supported outputs is “not worth it”, a feature strangely absent from many marketing tools.
 
 **Older projects** include OCR parsers for historic studbooks and fixing a decade-old day/month date swap that had quietly corrupted several thousand birthdates.
